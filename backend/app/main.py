@@ -20,7 +20,12 @@ frontend_origins = [
 ]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://localhost:4173", *frontend_origins],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://localhost:4173",
+        "https://impact-lens-kappa.vercel.app",
+        *frontend_origins,
+    ],
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
